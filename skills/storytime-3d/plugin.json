@@ -1,0 +1,8 @@
+{
+  "name": "storytime-3d-plugin",
+  "version": "1.0.0",
+  "description": "Plugin pembuat naskah, storyboard sinematik, dan adegan animasi 3D otomatis.",
+  "skills": [
+    "./skills/storytime-3d"
+  ]
+}
