@@ -1,0 +1,18 @@
+{
+  "project_title": "Judul Cerita",
+  "aspect_ratio": "9:16",
+  "visual_style": "3D Stickman",
+  "character_lock": "Deskripsi fisik karakter utama yang tidak boleh berubah",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timecode": "00:00 - 00:03",
+      "type": "Hook",
+      "voiceover": "Teks narasi pembuka",
+      "camera_shot": "Extreme Close-Up",
+      "camera_movement": "Dolly Zoom In",
+      "lighting": "Moody Neon",
+      "sfx": "Suara detak jantung"
+    }
+  ]
+}
